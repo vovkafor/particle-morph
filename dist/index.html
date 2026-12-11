@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="A WebGL study in interactive particle motion by Volodymyr Formanchuk.">
+  <title>Particle Morph · Volodymyr Formanchuk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="signature" href="https://vovkafor.github.io/neural-portfolio/">VF<span>Volodymyr Formanchuk</span></a>
+    <a class="source" href="https://github.com/vovkafor/particle-morph">GitHub ↗</a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Particle<br><span>Morph</span></h1>
+      <p>Move across the sculpture to scatter the beads. Switch shapes to watch the same particles dissolve and reform.</p>
+      <div class="spec"><span id="particle-count"></span><span>WebGL · Three.js</span></div>
+    </section>
+    <section class="exhibit" aria-label="Interactive particle sculpture">
+      <div class="stage">
+        <canvas id="simulation" role="img" aria-label="Translucent beads in a glass chamber"></canvas>
+        <div class="stage-caption"><strong id="shape-name">Orbit</strong><span id="shape-detail">A suspended core with tilted rings.</span></div>
+        <p class="fallback" hidden>WebGL is unavailable on this device.</p>
+      </div>
+      <div class="controls" role="group" aria-label="Particle shape">
+        <button type="button" data-shape="orbit" aria-pressed="true">Orbit</button>
+        <button type="button" data-shape="knot" aria-pressed="false">Knot</button>
+        <button type="button" data-shape="lattice" aria-pressed="false">Lattice</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="scene.js"></script>
+</body>
+</html>

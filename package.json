@@ -1,0 +1,12 @@
+{
+  "name": "particle-morph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": { "three": "0.182.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
